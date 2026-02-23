@@ -1,0 +1,94 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+.user-list {
+  display: flex;
+  justify-content: space-around;
+  margin: 0;
+  padding: 3px;
+  border: 1px solid #aaa;
+  list-style: none;
+  width: 800px;
+}
+
+.user-list-head {
+  font-weight: 700;
+  font-size: 20px;
+}
+.nav-list {
+  display: flex;
+  justify-content: space-around;
+  list-style: none;
+  width: 400px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse; /* Collapses borders into a single border */
+  margin-top: 15px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  overflow: hidden; /* Helps in applying border-radius to the table */
+  border-radius: 5px;
+}
+
+th,
+td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+thead th {
+  background-color: #009879;
+  color: white;
+  text-transform: uppercase;
+}
+
+.error {
+  border: 1px solid red;
+}
+.error :focus {
+  outline: 1px solid red;
+}
+.error-span {
+  color: red;
+}

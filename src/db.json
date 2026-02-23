@@ -1,0 +1,40 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Sam",
+      "age": "30",
+      "email": "sam@test.com"
+    },
+    {
+      "name": "Peter",
+      "age": "265",
+      "email": "peter@test.com",
+      "id": "2"
+    },
+    {
+      "name": "Anil",
+      "age": "32",
+      "email": "anil@test.com",
+      "id": "3"
+    },
+    {
+      "id": "4",
+      "name": "Bruce",
+      "age": "28",
+      "email": "bruce@test.com"
+    },
+    {
+      "id": "5",
+      "name": "Tonu",
+      "age": "23",
+      "email": "tony@test.com"
+    },
+    {
+      "id": "17f0",
+      "name": "Suma",
+      "age": "66",
+      "email": "suma@test.com"
+    }
+  ]
+}
